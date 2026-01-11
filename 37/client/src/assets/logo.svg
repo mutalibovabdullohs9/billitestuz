@@ -1,0 +1,10 @@
+<svg width="128" height="32" viewBox="0 0 512 128" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0" y="0" width="512" height="128" fill="#E3F2FD"/>
+  <g transform="translate(16,16)">
+    <circle cx="32" cy="48" r="28" fill="#0D47A1"/>
+    <text x="80" y="58" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#0D47A1">Billi School</text>
+  </g>
+  <g transform="translate(16,16)">
+    <path d="M32 10 L54 22 L32 34 L10 22 Z" fill="#FFC107"/>
+  </g>
+</svg>
